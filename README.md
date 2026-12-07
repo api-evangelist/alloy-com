@@ -104,10 +104,11 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Alloy Agentic Access](https://apis.io/agentic-access/alloy-com/alloy-com-agentic-access/)
 
-#### JSON Schema (12)
+#### JSON Schema (14)
 
 The data models the API reads and writes.
 
+- [BankAccount](https://apis.io/schemas/alloy-com/alloy-com-bank-account/)
 - [Batch](https://apis.io/schemas/alloy-com/alloy-com-batch/)
 - [Alloy Business Entity](https://apis.io/schemas/alloy-com/alloy-com-business-entity/)
 - [Case](https://apis.io/schemas/alloy-com/alloy-com-case/)
@@ -115,6 +116,7 @@ The data models the API reads and writes.
 - [Document](https://apis.io/schemas/alloy-com/alloy-com-document/)
 - [Alloy Entity](https://apis.io/schemas/alloy-com/alloy-com-entity/)
 - [Alloy Evaluation](https://apis.io/schemas/alloy-com/alloy-com-evaluation/)
+- [EvaluationRequest](https://apis.io/schemas/alloy-com/alloy-com-evaluation-request/)
 - [Event](https://apis.io/schemas/alloy-com/alloy-com-event/)
 - [List](https://apis.io/schemas/alloy-com/alloy-com-list/)
 - [Note](https://apis.io/schemas/alloy-com/alloy-com-note/)
