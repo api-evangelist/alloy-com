@@ -74,17 +74,10 @@ Everything profiled for Alloy is published on APIs.io rather than in this reposi
 
 ### APIs (19)
 
-- [Alloy Bank Accounts API](https://apis.io/apis/alloy-com/alloy-com-bank-accounts-api/) — Bank account records and related entity history.
 - [Alloy Batches API](https://apis.io/apis/alloy-com/alloy-com-batches-api/) — Batch processing of journey applications and evaluations.
 - [Alloy Cases API](https://apis.io/apis/alloy-com/alloy-com-cases-api/) — Case management, evidences, and review work items.
 - [Alloy Custom Lists API](https://apis.io/apis/alloy-com/alloy-com-custom-lists-api/) — Tenant-defined reference lists with versioning and activation.
-- [Alloy Documents API](https://apis.io/apis/alloy-com/alloy-com-documents-api/) — Uploaded identity, address, and supporting documents for entities.
-- [Alloy Entities API](https://apis.io/apis/alloy-com/alloy-com-entities-api/) — Person and business entities, notes, merging, feedback, and groups.
-- [Alloy Evaluations API](https://apis.io/apis/alloy-com/alloy-com-evaluations-api/) — Run, retrieve, and audit identity, KYC, KYB, AML, fraud, and credit evaluations.
-- [Alloy Events API](https://apis.io/apis/alloy-com/alloy-com-events-api/) — Real-time monitoring events for entities, accounts, transactions, and logins.
 - [Alloy Groups API](https://apis.io/apis/alloy-com/alloy-com-groups-api/) — Entity groups and group-level evaluations.
-- [Alloy Investigations API](https://apis.io/apis/alloy-com/alloy-com-investigations-api/) — Investigation lifecycle, assignment, review, archival, and types.
-- [Alloy Journeys API](https://apis.io/apis/alloy-com/alloy-com-journeys-api/) — Multi-step decisioning journeys, applications, batches, and reviews.
 - [Alloy Lists API](https://apis.io/apis/alloy-com/alloy-com-lists-api/) — Built-in watchlist-style lists and list metadata.
 - [Alloy Parameters API](https://apis.io/apis/alloy-com/alloy-com-parameters-api/) — Tenant-level parameters for evaluations and journeys.
 - [Alloy Portfolio Evaluations API](https://apis.io/apis/alloy-com/alloy-com-portfolio-evaluations-api/) — Bulk re-evaluations across a portfolio of entities.
@@ -92,7 +85,14 @@ Everything profiled for Alloy is published on APIs.io rather than in this reposi
 - [Alloy Reviews API](https://apis.io/apis/alloy-com/alloy-com-reviews-api/) — Manual review notes and decisions on entities.
 - [Alloy Entity Groups API](https://apis.io/apis/alloy-com/alloy-com-entity-groups-api/) — Entity groups can be used to associate multiple Person and Business Entities together at the point of onboarding and update throughout the entity lifecycle.
 - [Alloy Transactions API](https://apis.io/apis/alloy-com/alloy-com-transactions-api/) — Manage transactions. These transactions are aggregated and decisioned through Transaction Monitoring workflows and evaluations.
-- [Alloy O Auth API](https://apis.io/apis/alloy-com/alloy-com-oauth-api/) — These endpoints allow the API to be used by OAuth clients. They convert (application token) + (application secret) credentials into OAuth bearer tokens that…
+- [Alloy Bank Accounts API](https://apis.io/apis/alloy-com/alloy-com-bank-accounts-api/) — Get Bank Account data with historical bank account snapshots and entity data.
+- [Alloy Documents API](https://apis.io/apis/alloy-com/alloy-com-documents-api/) — The document upload API is a two-step process. First, the metadata for the document is specified, and the API returns a file identifier so the file can be…
+- [Alloy Entities API](https://apis.io/apis/alloy-com/alloy-com-entities-api/) — Entities are the center of the Alloy world. All evaluations, manual reviews, and documents are related to an entity whether or not you explicitly link them…
+- [Alloy Evaluations API](https://apis.io/apis/alloy-com/alloy-com-evaluations-api/) — Evaluations are a core part of the Alloy world. In order to onboard a customer you can run an evaluation under a specific workflow, and that will create…
+- [Alloy Events API](https://apis.io/apis/alloy-com/alloy-com-events-api/) — Events are how we receive ongoing data, including entities (persons, businesses), logins, bank accounts, and transactions.
+- [Alloy Investigations API](https://apis.io/apis/alloy-com/alloy-com-investigations-api/) — Investigations are reviewable items that contain Alerts for suspicious activities for Alloy's Ongoing Monitoring solution.
+- [Alloy Journeys API](https://apis.io/apis/alloy-com/alloy-com-journeys-api/) — A Journey is a decision configuration that allows you to run multiple workflows.
+- [Alloy OAuth API](https://apis.io/apis/alloy-com/alloy-com-oauth-api/) — These endpoints allow the API to be used by OAuth clients. They convert (application token) + (application secret) credentials into OAuth bearer tokens that…
 
 ### Published properties
 
@@ -102,15 +102,24 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Alloy Com Agentic Access](https://apis.io/agentic-access/alloy-com/alloy-com-agentic-access/)
+- [Alloy Agentic Access](https://apis.io/agentic-access/alloy-com/alloy-com-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (12)
 
 The data models the API reads and writes.
 
+- [Batch](https://apis.io/schemas/alloy-com/alloy-com-batch/)
 - [Alloy Business Entity](https://apis.io/schemas/alloy-com/alloy-com-business-entity/)
+- [Case](https://apis.io/schemas/alloy-com/alloy-com-case/)
+- [CustomList](https://apis.io/schemas/alloy-com/alloy-com-custom-list/)
+- [Document](https://apis.io/schemas/alloy-com/alloy-com-document/)
 - [Alloy Entity](https://apis.io/schemas/alloy-com/alloy-com-entity/)
 - [Alloy Evaluation](https://apis.io/schemas/alloy-com/alloy-com-evaluation/)
+- [Event](https://apis.io/schemas/alloy-com/alloy-com-event/)
+- [List](https://apis.io/schemas/alloy-com/alloy-com-list/)
+- [Note](https://apis.io/schemas/alloy-com/alloy-com-note/)
+- [PortfolioEvaluation](https://apis.io/schemas/alloy-com/alloy-com-portfolio-evaluation/)
+- [Review](https://apis.io/schemas/alloy-com/alloy-com-review/)
 
 #### JSON-LD (1)
 
@@ -128,10 +137,10 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Alloy Com Evaluation Response](https://apis.io/examples/alloy-com/alloy-com-evaluation-response/)
-- [Alloy Com Event Request](https://apis.io/examples/alloy-com/alloy-com-event-request/)
-- [Alloy Com Journey Application Request](https://apis.io/examples/alloy-com/alloy-com-journey-application-request/)
-- [Alloy Com Person Evaluation Request](https://apis.io/examples/alloy-com/alloy-com-person-evaluation-request/)
+- [Alloy Evaluation Response](https://apis.io/examples/alloy-com/alloy-com-evaluation-response/)
+- [Alloy Event Request](https://apis.io/examples/alloy-com/alloy-com-event-request/)
+- [Alloy Journey Application Request](https://apis.io/examples/alloy-com/alloy-com-journey-application-request/)
+- [Alloy Person Evaluation Request](https://apis.io/examples/alloy-com/alloy-com-person-evaluation-request/)
 
 #### Collections (19)
 
@@ -157,44 +166,45 @@ Postman and Open Collection request collections.
 - [Alloy Bank Accounts Published Attributes API](https://apis.io/collections/alloy-com/open-alloy-com-published-attributes-api/)
 - [Alloy Identity Bank Accounts Transactions API](https://apis.io/collections/alloy-com/open-alloy-com-transactions-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Alloy — jsonschema rules](https://apis.io/rules/alloy-com/alloy-com-jsonschema-spectral-rules/)
+- [Alloy API Rules](https://apis.io/rules/alloy-com/alloy-com-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Alloy Com Authentication](https://apis.io/security/alloy-com/alloy-com-authentication/)
-- [Alloy Com Domain Security](https://apis.io/security/alloy-com/alloy-com-domain-security/)
+- [Alloy Authentication](https://apis.io/security/alloy-com/alloy-com-authentication/)
+- [Alloy Domain Security](https://apis.io/security/alloy-com/alloy-com-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Alloy Com Scopes](https://apis.io/scopes/alloy-com/alloy-com-scopes/)
+- [Alloy Scopes](https://apis.io/scopes/alloy-com/alloy-com-scopes/)
 
 #### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Alloy Com Plans Pricing](https://apis.io/plans/alloy-com/alloy-com-plans-pricing/)
+- [Alloy Plans Pricing](https://apis.io/plans/alloy-com/alloy-com-plans-pricing/)
 - [Alloy Plans Pricing](https://apis.io/plans/alloy-com/alloy-plans-pricing/)
 
 #### Rate limits (2)
 
 Published request limits.
 
-- [Alloy Com Rate Limits](https://apis.io/rate-limits/alloy-com/alloy-com-rate-limits/)
+- [Alloy Rate Limits](https://apis.io/rate-limits/alloy-com/alloy-com-rate-limits/)
 - [Alloy Rate Limits](https://apis.io/rate-limits/alloy-com/alloy-rate-limits/)
 
 #### FinOps (2)
 
 What the API costs to run, by operation.
 
-- [Alloy Com Finops](https://apis.io/finops/alloy-com/alloy-com-finops/)
+- [Alloy Finops](https://apis.io/finops/alloy-com/alloy-com-finops/)
 - [Alloy Finops](https://apis.io/finops/alloy-com/alloy-finops/)
 
 ## Where to find this API
@@ -209,6 +219,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://help.alloy.com)
 - [Blog](https://www.alloy.com/blog)
 - [Security](https://www.alloy.com/security)
+- [Trust centre](https://trust.alloy.com/)
 - [Terms of service](https://www.alloy.com/tos)
 - [Privacy policy](https://www.alloy.com/privacy-policy)
 - [GitHub](https://github.com/UseAlloy)
